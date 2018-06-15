@@ -1,9 +1,9 @@
 # Review System
 
-[1. What is Review System?](#1)<br>
-[2. What is the need of Review System?](#2)<br>
-[3. What does Review System do?](#3)<br>
-[4. How does Review System accomplish its goals?](#4)<br>
+1. [What is Review System?](#1)<br>
+2. [What is the need of Review System?](#2)<br>
+3. [What does Review System do?](#3)<br>
+4. [How does Review System accomplish its goals?](#4)<br>
 
 ## <a name="1"> What is Review System?</a>
 Review System is a tool for peer review in an organization. It allows anonymous ratings and reviews. Analysis of previous ratings can be seen for each individual.
