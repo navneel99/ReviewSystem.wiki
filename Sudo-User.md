@@ -1,11 +1,11 @@
-The Sudo User
+## The Sudo User
 
 Sudo user acts as the superuser of the application. A specific URL has to be entered to go to the SudoUser login page.
 When running the app locally,
 ```
 localhost:<ALLOWED PORT>/sudo
 ```
-will open the SudoUser Portal. There is no visible difference in the portal except for the change in URL. Log in to the portal to open a form which gives various permissions to all the users. They Are:
+will open the Sudo User Portal. There is no visible difference in the portal except for the change in URL. Log in to the portal to open a form which gives various permissions to all the users. They Are:
 
 * If New Users can Register
 * If Everyone can see their Ratings
@@ -13,21 +13,21 @@ will open the SudoUser Portal. There is no visible difference in the portal exce
 * If Everyone can Rate others
 * Call the Update Function
 
-Registration Enabled
+### Registration Enabled
 
-The first option is to either allow or disallow the new users to get registered. This makes sure that, if the people n the organization are told a specific time period to get registered, no one else can enter the System.
+The first option is to either allow or disallow the new users to get registered. This makes sure that, if the people in the organization are told a specific time period to get registered, no one else can enter the System.
 
-Everyone canSee
+### Everyone canSee
 
 Normally, a user can only see the ratings(both own and others) if he/she has rated everyone else. If this box is ticked, then everyone in the System can see the ratings of all members.
 
 *This option is overriden by _Update Others_ if selected.*
 
-Everyone canRate
+### Everyone canRate
 
 As the name suggests, this method allows a user to rate others. If not selected, then users can't rate one another.
 
-Everyone canEdit
+### Everyone canEdit
 
 This option is important, as this option defines if the rating has to be changed, or added. 
 When it is ticked, a user can change his previous rating/review.
@@ -54,7 +54,7 @@ canRate and canEdit, when used together, give a lot of power to the SudoUser.
 </tr>
 </table>
 
-The Update Function
+### The Update Function
 
 Update Function dictates changes in the System. 
 * Selecting Update Others overrides the canSee parameter. Irrespective of whether canSee is ticked, if UpdateOthers is selected, then only those users who have rated everyone can see both their, and others ratings.
