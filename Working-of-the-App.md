@@ -32,5 +32,14 @@ Rating model is present in the app which works solely to store information regar
 Rater and Ratee are foreign key objects which connect them to their respective User Objects. Rating is an integer between 1 to 10. Review is the reason for the rating. Time of Rating is the timestamp of when the rating is added/updated and is going to be used for internal logic which would be covered under the Sudo User documentation.
 
 
+### Encryption of Data
+
+The Ratings, Reviews and Works are encrypted in the Review System, to ensure no data leakage in case of Database breach. The system uses the Django Signing class to return a URL-safe sha1 signed compressed JSON string.
+
+The ratings and reviews, once the form is submitted, is changed into individual tuples, encrypted and then stored.
+Now, when the data is required to be viewed, the encrypted data gets decrypted and is shown to the user.
+In this way, no unencrypted data gets stored in the database, so even the Django-admin can't view the data.
+
+
 
  
