@@ -1,4 +1,4 @@
-# Registering a user
+## Registering a user
 
 1. Starting the app opens a log-in screen. As the user has not yet created an account with the app, it is advisable to click on the <i>Register</i> on the top right corner of the screen.
 <!--Add image of the home screen with a red rectangle highlighting the 'Register' Button -->
