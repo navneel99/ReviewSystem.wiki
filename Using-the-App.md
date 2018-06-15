@@ -9,7 +9,7 @@
 
 [[Images/Register.png]]
 
-# Logging into the App
+## Logging into the App
 1. After a successful registration, the user is again redirected to the Log-in page. The user fills in his details to successfully log into his/her account. 
 
 [[Images/Profile without work.png]]
@@ -24,7 +24,7 @@
 [[Images/Profile with 1 added work.png]]
 
 #### <i>Added a work</i>
-# Rating Others
+## Rating Others
 
 1. Other people can be conveniently rated by clicking on the <i>Leaderboard</i> tab on the navbar.
 
