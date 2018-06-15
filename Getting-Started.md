@@ -38,4 +38,3 @@ For subsequent executions, just write:
 $python manage.py runserver
 ```
 <!--Enter image of running server here-->
-[[Images/Server Start.png]]
