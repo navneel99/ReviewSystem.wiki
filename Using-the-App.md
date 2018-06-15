@@ -21,6 +21,8 @@
 # Rating Others
 
 1. Other people can be conveniently rated by clicking on the <i>Leaderboard</i> tab on the navbar.
+[[Images/Leaderboard.png]]
 2. Once opened, list of all people in the organization with their current rating(which can't be viewed) and their Latest Work can be viewed.
 3. Click on a particular Name to open their profile.
+[[Images/Updated Ratings.png]]
 4. Select on the radio button corresponding to your rating and give the reason why have they got that rating. Click on submit.
