@@ -40,6 +40,6 @@ The ratings and reviews, once the form is submitted, is changed into individual 
 Now, when the data is required to be viewed, the encrypted data gets decrypted and is shown to the user.
 In this way, no unencrypted data gets stored in the database, so even the Django-admin can't view the data.
 
-
+[[Images/Encryption.jpeg]]
 
  
