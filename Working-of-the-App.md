@@ -42,3 +42,4 @@ In this way, no unencrypted data gets stored in the database, so even the Django
 
 <!--[[Images/Encryption.jpeg]]-->
 <img src="https://github.com/navneel99/ReviewSystem/wiki/Images/Encryption.jpeg" height=300% width=100%>
+<a href="https://github.com/navneel99/ReviewSystem/wiki/Images/Encryption.jpeg"><i><p align="center">Click for full size image</p></i></a>
