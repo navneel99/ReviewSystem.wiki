@@ -1,5 +1,6 @@
 ## How does the app work?
 
+
 ### Creating a user
 
 When a user registers, a User Account is created. The user contains various details of the user like the username, automatically generated userid, password. These all are stored in the User model. A separate Profile model is present which deals with the various permission a user has on the Review System platform. They are as follows:
@@ -30,6 +31,17 @@ Rating model is present in the app which works solely to store information regar
 * Time of Rating
 
 Rater and Ratee are foreign key objects which connect them to their respective User Objects. Rating is an integer between 1 to 10. Review is the reason for the rating. Time of Rating is the timestamp of when the rating is added/updated and is going to be used for internal logic which would be covered under the Sudo User documentation.
+
+
+
+
+[[Images/DBMS ER Diagram.jpeg]]
+
+
+* Red arrow shows method overload, where _Update Everyone_ overrules the _canRate,canEdit and canSee_ definitions for a user. More in the <a href="Sudo User">Sudo User</a> Page
+* User is a built-in Django Model, whereas Profile uses the User model along with a few other attributes.
+* Ratings stored are encrypted in the database.It is more appropiat to call it as a _signed_ rating and a _signed_ review
+* <i>user1</i> **rates** <i>user2</i>
 
 
 ### Encryption of Data
